@@ -1,0 +1,26 @@
+# Core ML Libraries
+torch>=2.0.0
+transformers>=4.30.0
+datasets
+tokenizers
+
+# Fine-tuning Libraries
+unsloth
+trl
+peft
+accelerate
+bitsandbytes
+
+# System Monitoring (optional - graceful fallback if missing)
+psutil
+
+# Data Processing
+numpy
+
+# Logging and Monitoring (optional - only used if enabled in config)
+tensorboard
+tqdm
+
+# File Handling (used by transformers/huggingface ecosystem)
+safetensors
+huggingface_hub
